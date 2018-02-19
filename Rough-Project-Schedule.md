@@ -2,7 +2,7 @@ First, let us lay our foundations: Given that, starting 2018-02-19 week, we have
 
 In the light of this setting, such a schedule can be suggested:
 1. 3 weeks of analysis and design
-2. 5 weeks of development and implementation
+2. 7 weeks of development and implementation
 3. 2 weeks of testing and "release"
 
 I can't tell if time allocated for each item is right, but I did not wish to cut analysis and design short lest they hurt the project down the line. If, perchance, it's satisfyingly completed before time's up, nothing's stopping us from moving on to the next stage.
