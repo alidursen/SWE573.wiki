@@ -1,6 +1,6 @@
 Our system, in operation, will have 2 phases: definition phase (P1) and announcement phase (P2);
 it will also have a way for returning Users(1) to view their Lottery(2) progress(VP).
-
+***
 * P1.1: The system should accept User Input(3).
 * P1.2: The system should have its own scheduling system.
 * P1.3: The system should send out Tweets per User Input, through User's Twitter account.
