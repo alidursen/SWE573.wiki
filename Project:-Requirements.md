@@ -21,7 +21,7 @@ Glossary:
 1. User: People or organizations, represented by a specific Twitter account, holding lotteries via our system.
 2. Lottery: Any marketing activity via Twitter that offers a prize upon its completion, with a specific set of entry conditions; aka _raffle_.
 2. User Input: Specific values (or default values if available) for
-  * Start and end date [default: current day and 1 week later];
-  * Prize [no default value];
-  * Entry condition [default: like, retweet, follow];
-  * Pre-advertisement, beginning, ending, winner announcements.
+    * Start and end date [default: current day and 1 week later];
+    * Prize [no default value];
+    * Entry condition [default: like, retweet, follow];
+    * Pre-advertisement, beginning, ending, winner announcements.
