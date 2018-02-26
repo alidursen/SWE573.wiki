@@ -5,7 +5,7 @@ it will also have a way for returning Users(1) to view their Lottery(2) progress
 * P1.2: The system should have its own scheduling system.
 * P1.3: The system should send out Tweets per User Input, through User's Twitter account.
 ***
-* P2.1: The system, once the entry period is finished, should obtain tweet statistics according to _Entry Condition_ \ s.
+* P2.1: The system, once the entry period is finished, should obtain tweet statistics according to _Entry Condition_\s.
 * P2.2: Gathering list of legitimate entries, the system should pick a winner.
 * P2.3: Once the winner is decided, they shall be informed via mention in a congratulatory tweet through User's Twitter account.
 * P2.4: The User is informed via e-mail.
