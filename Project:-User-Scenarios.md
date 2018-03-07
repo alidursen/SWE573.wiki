@@ -1,5 +1,5 @@
 ## User Profiles
-* Ahmet, who visits the website without a particular goal -or merely for personal amusement-, while surfing the internet. Not very tech literate.
+* Ahmet, who visits the website without a particular goal -or merely for personal amusement-, while surfing the internet. Not very tech savvy.
 * Aysun, who's holding a personal raffle to promote one particular Twitter account that she manages. University graduate that deserves the title.
 * Dilara, who's a Digital Marketing Assistant and hold many raffles on behalf of a number of brands. Doesn't love the job but it pays.
 
