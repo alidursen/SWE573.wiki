@@ -1,5 +1,6 @@
 Our system, in operation, will have 2 phases: definition phase (P1) and announcement phase (P2);
 it will also have a way for returning Users(1) to view their Lottery(2) progress(VP).
+During customer meetings and user story creation, further requirements (AP) arose. Those deal with further statistical tracking.
 ***
 * P1.1: The system should accept User Input(3).
 * P1.2: The system should have its own scheduling system.
@@ -17,8 +18,11 @@ it will also have a way for returning Users(1) to view their Lottery(2) progress
 * VP.5: The system should offer an option to the User to cancel the ongoing Lotteries.
 * VP.6: When a Lottery is cancelled, the system should announce that on User's behalf.
 ***
+a
+***
 Glossary:
-1. User: People or organizations, represented by a specific Twitter account, holding lotteries via our system.
+1. User: People or organizations, represented by a specific Twitter account, holding lotteries for their own Twitter accounts via our system.
+    1. Professional User: People or organizations, represented by a specific Twitter account, holding lotteries for third party Twitter accounts via our system.
 2. Lottery: Any marketing activity via Twitter that offers a prize upon its completion, with a specific set of entry conditions; aka _raffle_.
 2. User Input: Specific values (or default values if available) for
     * Start and end date [default: current day and 1 week later];
