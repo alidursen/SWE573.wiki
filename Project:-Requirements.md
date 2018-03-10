@@ -12,13 +12,18 @@ During customer meetings and user story creation, further requirements (AP) aros
 * P2.4: The User is informed via e-mail.
 ***
 * VP.1: Users should be identified by [Twitter account, e-mail address] pairs.
-* VP.2: The system should verify each log-in attempt with a Twitter direct message.
-* VP.3: First-time Users should provide their e-mail addresses for identification.
-* VP.4: The system, once logged-in, should provide User a list of their Lotteries so far, with fields [Start Date, End Date, Prize, Winner].
-* VP.5: The system should offer an option to the User to cancel the ongoing Lotteries.
-* VP.6: When a Lottery is cancelled, the system should announce that on User's behalf.
+* VP.2: Users should be able to change either of the identifiers with a 2-step verification process.
+* VP.3: The system should verify each log-in attempt with a Twitter direct message.
+* VP.4: First-time Users should provide their e-mail addresses for identification.
+* VP.5: The system, once logged-in, should provide User a list of their Lotteries so far, with fields [Start Date, End Date, Prize, Winner].
+* VP.6: The system should offer an option to the User to cancel the ongoing Lotteries.
+* VP.7: When a Lottery is cancelled, the system should announce that on User's behalf.
 ***
-a
+* AR.1: There should be a class of users, called Professional Users(1i), with more features available to them.
+* AR.2: Professional Users shall be able to create lotteries on behalf of _other_ Twitter accounts but not their own.
+* AR.3: Professional lotteries created this way should require a 2-step verification from both parties.
+* AR.4: Professional lotteries should offer a live tracking of retweets, follows from that tweet and follows in general during the lottery duration.
+* AR.5: Professional lotteries should also offer a statistic of follower count change for 1 and 3 days from the end of the lottery.
 ***
 Glossary:
 1. User: People or organizations, represented by a specific Twitter account, holding lotteries for their own Twitter accounts via our system.
