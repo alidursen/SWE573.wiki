@@ -23,12 +23,14 @@ During customer meetings and user story creation, further requirements dealing w
     5. The User can search previous Lotteries by [Start Date].
     6. The User can cancel the ongoing Lotteries.
     7. The system shall announce cancelled Lotteries on User's behalf.
-4. T
-* AR.1: There should be a class of users, called Professional Users(see Terminology, 1i), with more features available to them.
-* AR.2: Professional Users shall be able to create lotteries on behalf of _other_ Twitter accounts but not their own.
-* AR.3: Professional lotteries created this way should require a 2-step verification from both parties.
-* AR.4: Professional lotteries should offer a live tracking of retweets, follows from that tweet and follows in general during the lottery duration.
-* AR.5: Professional lotteries should also offer a statistic of follower count change for 1 and 3 days from the end of the lottery.
+4. The system shall differentiate between standard Users and Professional Users(see Terminology, 1i).
+    1. Professional Users shall be able to create lotteries on behalf of _other_ Twitter accounts that authorize the User; but not their own.
+    2. Professional Lotteries created this way should require a 2-step verification from both the User and the Twitter account.
+    3. The system shall track Professional Lottery tweet and Twitter account statistics, on an hourly basis, for the lottery duration.
+        1. The system shall track number of retweets of the Lottery tweet.
+        2. The system shall track the number of follows from the Lottery tweet.
+        3. The system shall track the number of follows in general.
+    4. Professional Lotteries shall measure follower count change for 1 and 3 days from the end of the lottery.
 ***
 Terminology:
 1. User: People or organizations, represented by a specific Twitter account, holding lotteries for their own Twitter accounts via our system.
