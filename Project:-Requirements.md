@@ -27,10 +27,11 @@ During customer meetings and user story creation, further requirements dealing w
     1. Professional Users shall be able to create lotteries on behalf of _other_ Twitter accounts that authorize the User; but not their own.
     2. Professional Lotteries created this way should require a 2-step verification from both the User and the Twitter account.
     3. The system shall track Professional Lottery tweet and Twitter account statistics, on an hourly basis, for the lottery duration.
-        1. The system shall track number of retweets of the Lottery tweet.
+        1. The system shall track the number of retweets of the Lottery tweet.
         2. The system shall track the number of follows from the Lottery tweet.
         3. The system shall track the number of follows in general.
     4. Professional Lotteries shall measure follower count change for 1 and 3 days from the end of the lottery.
+5. The system shall manage payment options for Professional Users.
 ***
 Terminology:
 1. User: People or organizations, represented by a specific Twitter account, holding lotteries for their own Twitter accounts via our system.
