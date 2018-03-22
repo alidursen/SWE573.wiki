@@ -8,7 +8,7 @@ During customer meetings and user story creation, further requirements dealing w
     3. The system shall tweet automatically, without further User interaction.
     4. The system shall retweet the Lottery tweet per _Reminder_(see Terminology, 3.5).
 2. The system shall manage the ending of the Lottery.
-    3. The system should Tweet the _ending message_ at the _end date_(see Terminology, 3.4, 3.1).
+    1. The system should Tweet the _ending message_ at the _end date_(see Terminology, 3.4, 3.1).
     2. The system should obtain the list of Twitter users that meet the _Entry Conditions_.
     2. System's own Twitter account should be excluded from the list.
     2. The system shall randomly pick a number of winners from the entrant list. 
