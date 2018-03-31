@@ -13,3 +13,6 @@ What I obtained:
 2018-02-26:
 
 We are getting more and more familiar with GitHub platform. Its existing _Projects_ feature offers a nice cooperative project management tool. It allows us to assign issues to specific projects and has the ability to automate where such things fall. Also, we can create milestones in an organic manner: more than one issue can be assigned to some milestone, and they may or may not have due dates.
+
+***
+2018-03-31: Here is a more reasonable "tutorial". It's definitely for ages strictly above 4.
